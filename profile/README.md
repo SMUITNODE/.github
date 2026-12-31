@@ -11,4 +11,4 @@ ITNODE(잇노드)는 선문대학교 IT 개발 학술 동아리입니다. 팀을
 
 첫 기수인 1기 모집을 준비하고 있습니다.
 
-[홈페이지](https://smuitnode.github.io/club-homepage/) · [모집 안내](https://smuitnode.github.io/club-homepage/recruit.html)
+[홈페이지](https://smuitnode.github.io/club-homepage/)  /  [모집 안내](https://smuitnode.github.io/club-homepage/recruit.html)
