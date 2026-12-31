@@ -1,4 +1,4 @@
-<a href="https://sunmoonunivdev.github.io/club-homepage/"><img src="https://raw.githubusercontent.com/SunmoonUnivDev/.github/main/profile/banner.png" alt="기획부터 출시까지, ITNODE. 선문대학교 IT 개발 학술 동아리, 잇노드" width="100%"></a>
+<a href="https://smuitnode.github.io/club-homepage/"><img src="https://raw.githubusercontent.com/SMUITNODE/.github/main/profile/banner.png" alt="기획부터 출시까지, ITNODE. 선문대학교 IT 개발 학술 동아리, 잇노드" width="100%"></a>
 
 ITNODE(잇노드)는 선문대학교 IT 개발 학술 동아리입니다. 팀을 꾸려 서비스를 기획부터 출시까지 만들고, 배운 것을 서로 나눕니다.
 
@@ -11,4 +11,4 @@ ITNODE(잇노드)는 선문대학교 IT 개발 학술 동아리입니다. 팀을
 
 첫 기수인 1기 모집을 준비하고 있습니다.
 
-[홈페이지](https://sunmoonunivdev.github.io/club-homepage/) · [모집 안내](https://sunmoonunivdev.github.io/club-homepage/recruit.html)
+[홈페이지](https://smuitnode.github.io/club-homepage/) · [모집 안내](https://smuitnode.github.io/club-homepage/recruit.html)
